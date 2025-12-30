@@ -1,0 +1,62 @@
+/* App background with gradient */
+.stApp {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 20px;
+}
+
+/* Main title */
+h1 {
+    color: #ffffff;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Text area styling */
+textarea {
+    background-color: #ffffff !important;
+    border-radius: 12px;
+    border: 3px solid #ff7a18;
+    font-size: 16px;
+    padding: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Predict button */
+button {
+    background: linear-gradient(90deg, #ff512f, #dd2476) !important;
+    color: #ffffff !important;
+    border-radius: 12px;
+    height: 48px;
+    width: 100%;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    box-shadow: 0px 5px 12px rgba(0,0,0,0.25);
+    transition: 0.3s ease-in-out;
+}
+
+/* Button hover effect */
+button:hover {
+    transform: scale(1.03);
+    background: linear-gradient(90deg, #dd2476, #ff512f) !important;
+}
+
+/* Result text */
+h2, h3 {
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Spam result color */
+h2:has(span.spam),
+h3:has(span.spam) {
+    color: #ff1744;
+}
+
+/* Not spam result color */
+h2:has(span.not-spam),
+h3:has(span.not-spam) {
+    color: #00e676;
+}
+
